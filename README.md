@@ -15,9 +15,12 @@ Built with Python, scikit-learn, statsmodels, and Streamlit.
 ## Screenshots
 
 <!-- Add screenshots here, e.g. -->
-<!-- ![Dashboard](screenshots/dashboard.png) -->
-<!-- ![Win Predictor](screenshots/win_predictor.png) -->
-<!-- ![Rating Forecast](screenshots/rating_forecast.png) -->
+<img width="1445" height="688" alt="Screenshot_8-8-2026_21324_chess-dashboard-improved-kxcyh9pakbckwjs9u7bpfm streamlit app" src="https://github.com/user-attachments/assets/80bdb898-876e-48f6-b8c2-07980dc0b972" />
+
+<img width="1491" height="891" alt="Screenshot_8-8-2026_21223_chess-dashboard-improved-kxcyh9pakbckwjs9u7bpfm streamlit app" src="https://github.com/user-attachments/assets/1524f430-dd12-4ac8-904f-d4840b5f0f2c" />
+
+<img width="1437" height="891" alt="Screenshot_8-8-2026_21311_chess-dashboard-improved-kxcyh9pakbckwjs9u7bpfm streamlit app" src="https://github.com/user-attachments/assets/6b6a206f-e9f0-4eab-840f-2a665ab28818" />
+
 
 ---
 
