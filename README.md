@@ -1,5 +1,7 @@
 🔗 **[Live App](https://chess-dashboard-improved-kxcyh9pakbckwjs9u7bpfm.streamlit.app/)**
 
+*The free app sleeps when nobody has used it for a while. If you see a wake-up screen, click the button and give it about 30 seconds.*
+
 # ♟️ Chess Performance Dashboard + ML Win Predictor & Rating Forecaster
 
 An end-to-end analytics and machine learning project built on my own Chess.com game history (~3,800 games, 2023–2026). The project has three parts:
